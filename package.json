@@ -12,7 +12,7 @@
     "predev": "node scripts/embed-sandbox.mjs",
     "embed": "node scripts/embed-sandbox.mjs",
     "check:no-cheating": "node scripts/check-no-cheating.mjs",
-    "test": "node --experimental-strip-types --test tests/*.test.mjs"
+    "test": "node scripts/check-agent-text.mjs && node --experimental-strip-types --test tests/*.test.mjs"
   },
   "dependencies": {
     "@vercel/blob": "^2.9.0",
