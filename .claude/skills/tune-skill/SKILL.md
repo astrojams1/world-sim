@@ -14,17 +14,6 @@ report is written. A confirmed record is also committed, pushed and merged.
 One run is one iteration of the tuning loop for World Sim. Run it again and again (for example with
 `/loop /tune-skill`) until the benchmark stops improving or the user stops you.
 
-## Where things are
-
-| What | Where |
-|---|---|
-| Record, history, hypotheses tried, capacity ladder | `bench/BENCH.md` |
-| Per-run results | `bench/results/` |
-| Prompt | `src/lib/skill.ts` |
-| Helper tools | `src/lib/sandbox/worldsim.py` |
-| Bench | `scripts/bench.mjs` (`BENCH_SEEDS`) |
-| Static anti-cheat check | `npm run check:no-cheating` |
-
 ## A run
 
 1. **Read** `bench/BENCH.md`: the record, the history, the hypotheses already tried and the capacity ladder. Read the
